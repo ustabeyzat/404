@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+<meta name="author" content="usta">
+
+<link rel="icon" href="empty.png">
+<title>EMPTY</title>
+
+<style type="text/css">
+::-webkit-scrollbar {
+	background: white;
+	width: 8px;
+	height: 10px;
+}
+::-webkit-scrollbar-thumb {
+    background: black;
+}
+::selection {
+	background: black;
+	color: white;
+}
+@font-face {
+	font-family: "fontum";
+	src: url("src/assets/trebuc.ttf");
+}
+@keyframes yuzdur {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+@keyframes yuzdur-sekil {
+	0%, 100% {
+		transform: translateY(0) rotate(0deg);
+	}
+	33% {
+		transform: translateY(-15px) rotate(120deg);
+	}
+	66% {
+		transform: translateY(15px) rotate(240deg);
+	}
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+	-webkit-tap-highlight-color: transparent;
+	font-family: "fontum";
+	background: linear-gradient(135deg, #E0B351 0%, #5D4324 100%);
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+}
+a {
+	text-decoration: none;
+	color: black;
+	cursor: pointer;
+}
+.sekil {
+	position: absolute;
+	border-radius: 50%;
+	animation: yuzdur-sekil 15s infinite linear;
+	z-index: -1;
+}
+.sekil:nth-of-type(1) {
+	width: 40px;
+	height: 40px;
+	top: 20%;
+	left: 10%;
+	background: #E0B351;
+}
+.sekil:nth-of-type(2) {
+	width: 60px;
+	height: 60px;
+	top: 70%;
+	left: 80%;
+	background: rgba(255, 165, 0, 0.15);
+}
+.sekil:nth-of-type(3) {
+	width: 30px;
+	height: 30px;
+	top: 30%;
+	left: 85%;
+	background: rgba(255, 165, 0, 0.15);
+}
+#main {
+	background: white;
+	border-radius: 20px;
+	padding: 30px 25px;
+	text-align: center;
+	box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+	width: 280px;
+	border: 2px solid #E0B351;
+	position: relative;
+	overflow: hidden;
+}
+.dekor {
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+	position: absolute;
+	opacity: 0.08;
+	font-size: 60px;
+	z-index: 0;
+	color: #5D4324;
+}
+.dekor-1 {
+	top: -15px;
+	right: -5px;
+}
+.dekor-2 {
+	bottom: -20px;
+	left: -10px;
+	transform: rotate(45deg);
+}
+#ikon {
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+	font-size: 70px;
+	font-weight: 900;
+	color: #5D4324;
+	line-height: 1;
+	margin-top: 15px;
+	margin-bottom: 8px;
+	text-shadow: 2px 2px 0 #E0B351;
+	animation: yuzdur 3s ease-in-out infinite;
+}
+#baslik {
+	font-size: 70px;
+	font-weight: 900;
+	color: #5D4324;
+	margin-top: 25px;
+	margin-bottom: 8px;
+	text-shadow: 2px 2px 0 #E0B351;
+}
+#not {
+	font-size: 30px;
+	font-weight: 700;
+	margin-bottom: 12px;
+	color: #5D4324;
+}
+#buton {
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+	display: flex;
+	justify-content: center;
+}
+#btn {
+	margin-top: 25px;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 14px;
+  background: linear-gradient(135deg, #E0B351, orange);
+  color: #5D4324;
+  box-shadow: 0 4px 15px rgba(224, 179, 81, 0.4);
+  border: 2px solid #767C87;
+	transition: all 0.3s ease;
+}
+#btn:hover {
+	transform: translateY(-5px);
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+	background: linear-gradient(135deg, orange, #E0B351);
+}
+#ev {
+	margin-right: 8px;
+	font-size: 16px;
+}
+#btn:hover #ev {
+	transform: scale(1.1) rotate(20deg);
+}
+</style>
+</head>
+<body>
+<div class="sekil"></div>
+<div class="sekil"></div>
+<div class="sekil"></div>
+
+<div id="main">
+  <div class="dekor dekor-1">404</div>
+  <div class="dekor dekor-2">✧</div>
+
+  <div id="ikon">🔍</div>
+  <div id="baslik">404</div>
+  <h1 id="not">Sayfa Yok</h1>
+
+  <div id="buton">
+    <a href="/" id="btn"><span id="ev">🏠</span> Ana Sayfa</a>
+  </div>
+</div>
+</body>
+</html>
