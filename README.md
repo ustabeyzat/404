@@ -1,1 +1,1 @@
-# 404 Status Code
+# 404 Status Code Template
